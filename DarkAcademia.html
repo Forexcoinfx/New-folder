@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Capstone Project</title>
+        <style>
+           body {
+            margin: 0;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+           } 
+           .topnav {
+            overflow: hidden;
+            background-color: #333;
+           }
+           .topnav a {
+            float: left;
+            color: #1Affa3;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        .topnav a.active {
+            background-color: #FFE066;
+            color: black;
+        }
+         .topnav a:hover {
+            background-color: #ddd;
+            color: black;
+         }
+         .section{
+    text-align: center;
+    padding: 50px 80px;
+}
+.section-dark{
+    background-color: #282e34;
+    color: #507440;
+}
+.img1{
+    background-image: url("download.jpg");
+    min-height: 400px;
+}
+.img2{
+    background-image:url("image.jpg") ;
+    min-height: 400px;
+}
+.img3{
+    background-image:url("images.jpg");
+    min-height: 400px;
+}
+.img1,.img2,.img3{
+    position: relative;
+    opacity: 0.70;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.pText{
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: #2d5834;
+    font-size: 27px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+.pText .border-trans{
+    background-color: transparent;
+}
+.pText .border{
+    background-color: #111;
+    color: #fff;
+    padding: 20px;
+}
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+               <a href="#" class="active">HOME</a>
+               <a href="#">ABOUT_US</a>
+               <a href="#">GALLERY</a>
+               <a href="#">CONTACT_US</a>
+        </div>
+        <section>
+            <img src="download.jpg" alt="image1" class="mySlides" style="height: 500px; width: 1200px;">
+            <img src="image.jpg" alt="image2" class="mySlides" style="height: 500px; width: 1200px;">
+            <img src="images.jpg" alt="image3" class="mySlides" style="height: 500px; width: 1200px;">
+        </section>
+         <section class="section section-dark">
+            <h2>Dark Academia x Slytherin</h2>
+            <h3>Born with Ambition. Destined to leave a Legacy.</h3>
+            <p>Some are born to follow the path laid before them.
+                 Others are born to create it. A Slytherin understands that 
+                 leadership is not about being the loudest voice in the room, 
+                 but the one with the clearest vision. Every choice is made
+                  with purpose, every setback becomes a lesson, and every victory 
+                  is earned through patience, intelligence, and unwavering ambition. 
+                  Born to lead—not because fate demanded it, but because excellence
+                   was always the only destination.
+
+            </p>
+        </section>
+        <div class="img1">
+            <div class="pText">
+                <span class="border-trans">Cunning isn't cruelity. 
+                </span>
+            </div>
+        </div>
+         <section class="section section-dark">
+            <h2>Knowledge is the queitest power</h2>
+            <p>Knowledge is the quietest power because it never demands 
+                attention—it simply transforms the one who possesses it. 
+                It speaks through thoughtful decisions, patient observation,
+                 and the confidence that comes from understanding rather than 
+                 assumption. While strength may fade and influence may shift, 
+                 knowledge endures, growing with every page turned, every 
+                 question asked, and every lesson learned. The wisest minds
+                  rarely seek the spotlight, for they know that true power 
+                  lies not in being heard by everyone, but in seeing what 
+                  others fail to notice.
+</p>
+        </section>
+        <div class="img1">
+            <div class="pText">
+                <span class="border-trans">Books sharpen the sharpest minds
+                </span>
+            </div>
+        </div>
+         <section class="section section-dark">
+            <h2>Lead with Purpose. Win with Patience</h2>
+            <p>To lead with purpose is to know where you're going before 
+                taking the first step. It means choosing wisdom over impulse, 
+                strategy over haste, and integrity over applause. Every meaningful 
+                victory is built through patience—the discipline to wait, to learn, 
+                and to act at the right moment. Success is rarely claimed by those
+                 who rush, but by those who remain steady when others lose focus.
+                  Lead with purpose. Win with patience. Because the greatest triumphs
+                   are earned, never hurried.
+</p>
+        </section>
+        <div class="footer">
+          <p>@copy all rights are reserved by Sahasra Rebba</p>
+        </div>
+        <script>
+            var myIndex=0
+carousel()
+function carousel(){
+    var i
+    var x=document.getElementsByClassName("mySlides")
+    for(i=0; i<x.length; i++){
+        x[i].style.display="none"
+    }
+    myIndex++
+    if(myIndex>x.length){
+        myIndex=1
+    }
+    x[myIndex-1].style.display="block"
+    setTimeout(carousel,3000)
+}
+        </script>
+    </body>
+</html>
