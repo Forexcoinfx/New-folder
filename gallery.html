@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Gallery
+        </title>
+        <style>
+             .gallery{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:20px;
+        }
+
+        .gallery img{
+            width:250px;
+            height:180px;
+            object-fit:cover;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.4);
+            transition:0.4s;
+        }
+
+        .gallery img:hover{
+            transform:scale(1.05);
+        }
+ .topnav{
+            overflow:hidden;
+            background-color:#333;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        .topnav a{
+            float:left;
+            color:#1Affa3;
+            text-align:center;
+            padding:14px 16px;
+            text-decoration:none;
+            font-size:17px;
+        }
+
+        .topnav a:hover{
+            background:#ddd;
+            color:black;
+        }
+
+        .topnav a.active{
+            background:#FFE066;
+            color:black;
+        }
+        </style>
+    </head>
+    <body>
+                 <div class="topnav">
+        <a href="DarkAcademia.html" class="active">HOME</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT US</a>
+    </div>
+            <section id="gallery" class="section section-dark">
+        <h2>Gallery</h2>
+        <p>
+            Explore the aesthetic world of Dark Academia and
+            Slytherin through these images.
+        </p>
+
+        <div class="gallery">
+            <img src="download.jpg" alt="Gallery Image 1">
+            <img src="image.jpg" alt="Gallery Image 2">
+            <img src="images.jpg" alt="Gallery Image 3">
+            <img src="dakaca.jpg" alt="Gallery Image 4">
+            <img src="muhehe.jpg" alt="Gallery Image 5">
+        </div>
+    </section>
+    </body>
+</html>

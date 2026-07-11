@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contacts</title>
+        <style>
+            
+        form{
+            margin-top:20px;
+            background-color: rgb(69, 64, 64);
+        }
+
+        form input,
+        form textarea{
+            width:60%;
+            padding:12px;
+            margin:10px;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+        }
+
+        form button{
+            padding:12px 25px;
+            background:#FFE066;
+            color:black;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        form button:hover{
+            background:#1Affa3;
+        }
+        .topnav{
+            overflow:hidden;
+            background-color:#333;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        .topnav a{
+            float:left;
+            color:#1Affa3;
+            text-align:center;
+            padding:14px 16px;
+            text-decoration:none;
+            font-size:17px;
+        }
+
+        .topnav a:hover{
+            background:#ddd;
+            color:black;
+        }
+
+        .topnav a.active{
+            background:#FFE066;
+            color:black;
+        }
+        .myInfo
+         {
+            background-color: rgb(69, 64, 64);
+            color: white;
+        }
+        </style>
+    </head>
+    <body>
+             <div class="topnav">
+        <a href="DarkAcademia.html" class="active">HOME</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT US</a>
+    </div>
+        <section id="contact" class="section section-dark">
+        <h2>Contact Us</h2>
+        <p>
+            Have questions, suggestions, or just want to connect?
+            We'd love to hear from you!
+        </p>
+
+        <form>
+            <input type="text" placeholder="Enter Your Name" required><br>
+
+            <input type="email" placeholder="Enter Your Email" required><br>
+
+            <textarea rows="6" placeholder="Enter Your Message" required></textarea><br>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <br>
+
+      <div class="myInfo">
+          <h3>Connect With Us</h3>
+        <p>Email: sahasrarebba@gmail.com</p>
+        <p>Phone: +91 9025457834</p>
+        <p>Location: Andhra Pradesh, India</p>
+      </div>
+    </section>
+    </body>
+</html>

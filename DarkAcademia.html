@@ -1,172 +1,367 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>Capstone Project</title>
-        <style>
-           body {
-            margin: 0;
-            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-           } 
-           .topnav {
-            overflow: hidden;
-            background-color: #333;
-           }
-           .topnav a {
-            float: left;
-            color: #1Affa3;
-            text-align: center;
-            padding: 14px 16px;
-            text-decoration: none;
-            font-size: 17px;
-        }
-        .topnav a.active {
-            background-color: #FFE066;
-            color: black;
-        }
-         .topnav a:hover {
-            background-color: #ddd;
-            color: black;
-         }
-         .section{
-    text-align: center;
-    padding: 50px 80px;
-}
-.section-dark{
-    background-color: #282e34;
-    color: #507440;
-}
-.img1{
-    background-image: url("download.jpg");
-    min-height: 400px;
-}
-.img2{
-    background-image:url("image.jpg") ;
-    min-height: 400px;
-}
-.img3{
-    background-image:url("images.jpg");
-    min-height: 400px;
-}
-.img1,.img2,.img3{
-    position: relative;
-    opacity: 0.70;
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
-.pText{
-    position: absolute;
-    top: 50%;
-    width: 100%;
-    text-align: center;
-    color: #2d5834;
-    font-size: 27px;
-    letter-spacing: 8px;
-    text-transform: uppercase;
-}
-.pText .border-trans{
-    background-color: transparent;
-}
-.pText .border{
-    background-color: #111;
-    color: #fff;
-    padding: 20px;
-}
-.footer {
-  position: fixed;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  background-color: black;
-  color: white;
-  text-align: center;
-}
-        </style>
-    </head>
-    <body>
-        <div class="topnav">
-               <a href="#" class="active">HOME</a>
-               <a href="#">ABOUT_US</a>
-               <a href="#">GALLERY</a>
-               <a href="#">CONTACT_US</a>
-        </div>
-        <section>
-            <img src="download.jpg" alt="image1" class="mySlides" style="height: 500px; width: 1200px;">
-            <img src="image.jpg" alt="image2" class="mySlides" style="height: 500px; width: 1200px;">
-            <img src="images.jpg" alt="image3" class="mySlides" style="height: 500px; width: 1200px;">
-        </section>
-         <section class="section section-dark">
-            <h2>Dark Academia x Slytherin</h2>
-            <h3>Born with Ambition. Destined to leave a Legacy.</h3>
-            <p>Some are born to follow the path laid before them.
-                 Others are born to create it. A Slytherin understands that 
-                 leadership is not about being the loudest voice in the room, 
-                 but the one with the clearest vision. Every choice is made
-                  with purpose, every setback becomes a lesson, and every victory 
-                  is earned through patience, intelligence, and unwavering ambition. 
-                  Born to lead—not because fate demanded it, but because excellence
-                   was always the only destination.
+<head>
+    <title>Capstone Project</title>
 
-            </p>
-        </section>
-        <div class="img1">
-            <div class="pText">
-                <span class="border-trans">Cunning isn't cruelity. 
-                </span>
-            </div>
+    <style>
+        body{
+            margin:0;
+            font-family:'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+       
+        .topnav{
+            overflow:hidden;
+            background-color:#333;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        .topnav a{
+            float:left;
+            color:#1Affa3;
+            text-align:center;
+            padding:14px 16px;
+            text-decoration:none;
+            font-size:17px;
+        }
+
+        .topnav a:hover{
+            background:#ddd;
+            color:black;
+        }
+
+        .topnav a.active{
+            background:#FFE066;
+            color:black;
+        }
+
+        /* Sections */
+        .section{
+            text-align:center;
+            padding:50px 80px;
+        }
+
+        .section-dark{
+            background-color:#282e34;
+            color:#507440;
+        }
+
+        /* Parallax Images */
+        .img1{
+            background-image:url("download.jpg");
+            min-height:400px;
+        }
+
+        .img2{
+            background-image:url("image.jpg");
+            min-height:400px;
+        }
+
+        .img3{
+            background-image:url("images.jpg");
+            min-height:400px;
+        }
+
+        .img4{
+            background-image:url("dakaca.jpg");
+            min-height:400px;
+        }
+
+        .img1,
+        .img2,
+        .img3,
+        .img4{
+            position:relative;
+            opacity:0.70;
+            background-position:center;
+            background-size:cover;
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+        }
+
+       
+        .pText{
+            position:absolute;
+            top:50%;
+            width:100%;
+            text-align:center;
+            color:#2d5834;
+            font-size:27px;
+            letter-spacing:8px;
+            text-transform:uppercase;
+        }
+
+        .pText .border{
+            background:#111;
+            color:#fff;
+            padding:20px;
+        }
+
+        .pText .border-trans{
+            background:transparent;
+        }
+
+       
+        .mySlides{
+            display:none;
+            width:100%;
+            height:500px;
+            object-fit:cover;
+        }
+
+    
+        .gallery{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:20px;
+        }
+
+        .gallery img{
+            width:250px;
+            height:180px;
+            object-fit:cover;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.4);
+            transition:0.4s;
+        }
+
+        .gallery img:hover{
+            transform:scale(1.05);
+        }
+
+       
+        form{
+            margin-top:20px;
+        }
+
+        form input,
+        form textarea{
+            width:60%;
+            padding:12px;
+            margin:10px;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+        }
+
+        form button{
+            padding:12px 25px;
+            background:#FFE066;
+            color:black;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        form button:hover{
+            background:#1Affa3;
+        }
+
+        /* Footer */
+        .footer{
+            background:black;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="topnav">
+        <a href="DarkAcademia.html" class="active">HOME</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="contact.html">CONTACT US</a>
+    </div>
+
+    <!-- Home / Slideshow -->
+    <section id="home">
+        <img src="download.jpg" alt="image1" class="mySlides">
+        <img src="image.jpg" alt="image2" class="mySlides">
+        <img src="images.jpg" alt="image3" class="mySlides">
+        <img src="dakaca.jpg" alt="image4" class="mySlides">
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-dark">
+        <h2>Dark Academia x Slytherin</h2>
+        <h3>Born with Ambition. Destined to Leave a Legacy.</h3>
+
+        <p>
+            Some are born to follow the path laid before them.
+            Others are born to create it. A Slytherin understands
+            that leadership is not about being the loudest voice in
+            the room, but the one with the clearest vision. Every
+            choice is made with purpose, every setback becomes a
+            lesson, and every victory is earned through patience,
+            intelligence, and unwavering ambition. Born to lead—not
+            because fate demanded it, but because excellence was
+            always the only destination.
+        </p>
+    </section>
+
+    <div class="img1">
+        <div class="pText">
+            <span class="border-trans">
+                Cunning isn't cruelty.
+            </span>
         </div>
-         <section class="section section-dark">
-            <h2>Knowledge is the queitest power</h2>
-            <p>Knowledge is the quietest power because it never demands 
-                attention—it simply transforms the one who possesses it. 
-                It speaks through thoughtful decisions, patient observation,
-                 and the confidence that comes from understanding rather than 
-                 assumption. While strength may fade and influence may shift, 
-                 knowledge endures, growing with every page turned, every 
-                 question asked, and every lesson learned. The wisest minds
-                  rarely seek the spotlight, for they know that true power 
-                  lies not in being heard by everyone, but in seeing what 
-                  others fail to notice.
-</p>
-        </section>
-        <div class="img1">
-            <div class="pText">
-                <span class="border-trans">Books sharpen the sharpest minds
-                </span>
-            </div>
+    </div>
+
+    <section class="section section-dark">
+        <h2>Knowledge is the Quietest Power</h2>
+
+        <p>
+            Knowledge is the quietest power because it never demands
+            attention—it simply transforms the one who possesses it.
+            It speaks through thoughtful decisions, patient observation,
+            and the confidence that comes from understanding rather
+            than assumption. While strength may fade and influence
+            may shift, knowledge endures, growing with every page
+            turned, every question asked, and every lesson learned.
+            The wisest minds rarely seek the spotlight, for they know
+            that true power lies not in being heard by everyone, but
+            in seeing what others fail to notice.
+        </p>
+    </section>
+
+    <div class="img2">
+        <div class="pText">
+            <span class="border-trans">
+                Books sharpen the sharpest minds.
+            </span>
         </div>
-         <section class="section section-dark">
-            <h2>Lead with Purpose. Win with Patience</h2>
-            <p>To lead with purpose is to know where you're going before 
-                taking the first step. It means choosing wisdom over impulse, 
-                strategy over haste, and integrity over applause. Every meaningful 
-                victory is built through patience—the discipline to wait, to learn, 
-                and to act at the right moment. Success is rarely claimed by those
-                 who rush, but by those who remain steady when others lose focus.
-                  Lead with purpose. Win with patience. Because the greatest triumphs
-                   are earned, never hurried.
-</p>
-        </section>
-        <div class="footer">
-          <p>@copy all rights are reserved by Sahasra Rebba</p>
+    </div>
+
+    <section class="section section-dark">
+        <h2>Lead with Purpose. Win with Patience.</h2>
+
+        <p>
+            To lead with purpose is to know where you're going before
+            taking the first step. It means choosing wisdom over
+            impulse, strategy over haste, and integrity over applause.
+            Every meaningful victory is built through patience—the
+            discipline to wait, to learn, and to act at the right
+            moment. Success is rarely claimed by those who rush, but
+            by those who remain steady when others lose focus.
+            Lead with purpose. Win with patience. Because the greatest
+            triumphs are earned, never hurried.
+        </p>
+    </section>
+
+    <div class="img3">
+        <div class="pText">
+            <span class="border-trans">
+
+    <section class="section section-dark">
+        <h2>Silent Minds Conquer Kingdoms</h2>
+
+        <p>
+            Silent minds conquer kingdoms not through noise, but
+            through wisdom, patience, and precision. They observe
+            before they speak, think before they act, and understand
+            that every decision carries weight. While others seek
+            recognition, they quietly build their strength, allowing
+            their actions to speak louder than their words. True
+            influence is never measured by the volume of a voice,
+            but by the legacy it leaves behind.
+        </p>
+    </section>
+
+    <div class="img4">
+        <div class="pText">
+            <span class="border-trans">
+                Greatness grows in silence.
+            </span>
         </div>
-        <script>
-            var myIndex=0
-carousel()
-function carousel(){
-    var i
-    var x=document.getElementsByClassName("mySlides")
-    for(i=0; i<x.length; i++){
-        x[i].style.display="none"
-    }
-    myIndex++
-    if(myIndex>x.length){
-        myIndex=1
-    }
-    x[myIndex-1].style.display="block"
-    setTimeout(carousel,3000)
-}
-        </script>
-    </body>
+    </div>                Leadership is earned. Not given.
+            </span>
+        </div>
+    </div>
+
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section section-dark">
+        <h2>Gallery</h2>
+        <p>
+            Explore the aesthetic world of Dark Academia and
+            Slytherin through these images.
+        </p>
+
+        <div class="gallery">
+            <img src="download.jpg" alt="Gallery Image 1">
+            <img src="image.jpg" alt="Gallery Image 2">
+            <img src="images.jpg" alt="Gallery Image 3">
+            <img src="dakaca.jpg" alt="Gallery Image 4">
+        </div>
+    </section>
+        <!-- Contact Us Section -->
+    <section id="contact" class="section section-dark">
+        <h2>Contact Us</h2>
+        <p>
+            Have questions, suggestions, or just want to connect?
+            We'd love to hear from you!
+        </p>
+
+        <form>
+            <input type="text" placeholder="Enter Your Name" required><br>
+
+            <input type="email" placeholder="Enter Your Email" required><br>
+
+            <textarea rows="6" placeholder="Enter Your Message" required></textarea><br>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <br>
+
+        <h3>Connect With Us</h3>
+        <p>Email: sahasrarebba@example.com</p>
+        <p>Phone: +91 XXXXXXXXXX</p>
+        <p>Location: Andhra Pradesh, India</p>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; All Rights Reserved by Sahasra Rebba</p>
+    </div>
+
+    <!-- JavaScript Slideshow -->
+    <script>
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+
+            myIndex++;
+
+            if (myIndex > x.length) {
+                myIndex = 1;
+            }
+
+            x[myIndex - 1].style.display = "block";
+
+            setTimeout(carousel, 3000);
+        }
+    </script>
+
+</body>
 </html>
